@@ -17,7 +17,7 @@ lora:
   apply_to_mask_decoder: true        # refine thin-line boundaries
 
 training:
-  data_dir: "/workspace/data"
+  data_dir: "data"
   batch_size: 8
   num_epochs: 15
   learning_rate: 5e-5
